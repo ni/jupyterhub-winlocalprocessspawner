@@ -104,7 +104,7 @@ tenacity==7.0.0
 terminado==0.8.3
 testpath==0.4.4
 textwrap3==0.9.2
-tornado==6.1
+tornado==6.5.7
 tqdm==4.60.0
 traitlets==5.0.5
 webencodings==0.5.1
