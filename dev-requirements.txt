@@ -116,7 +116,7 @@ black==24.8.0
 ni-python-styleguide==0.4.9 # pinned in order to prevent potential future incompatibilities with Python 3.8
 pytest==4.6.11
 pytest-asyncio==0.10.0
-cryptography==3.4.8
+cryptography==48.0.1
 markupsafe==2.0.1
 configurable-http-proxy==0.4.0
 
